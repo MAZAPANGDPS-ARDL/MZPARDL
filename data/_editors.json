@@ -1,27 +1,27 @@
 [
     {
         "role": "owner",
-        "name": "List Owner",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "SoyDenzel74",
+        "link": "https://www.youtube.com/@Aymigatitomiaumiau74"
     },
     {
         "role": "admin",
-        "name": "List Admin",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "-",
+        "link": "https://www.youtube.com/@amzapangdps69"
     },
     {
         "role": "helper",
-        "name": "List Helper",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "-",
+        "link": "https://www.youtube.com/@amzapangdps69"
     },
     {
-        "role": "trial",
-        "name": "Trial List Helper",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "role": "trial helper",
+        "name": "Mralex",
+        "link": "https://www.youtube.com/@Mralex15"
     },
     {
         "role": "dev",
-        "name": "List Coder",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "-",
+        "link": "https://www.youtube.com/@amzapangdps69"
     }
 ]
